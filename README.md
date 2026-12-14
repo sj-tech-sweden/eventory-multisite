@@ -1,5 +1,8 @@
 [![Netlify Status](https://api.netlify.com/api/v1/badges/220acd99-3fa3-4cc8-b99e-b455b28868bb/deploy-status)](https://app.netlify.com/sites/eventory-multisite/deploys)
 
+# Archived
+Since I don't use Eventory any longer I have stopped maintaining this project.
+
 # Eventory multisite (eventory-multisite)
 
 A project to view multiple eventory oganisations at once
